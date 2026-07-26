@@ -222,6 +222,7 @@ a {
 
 p {
     margin-bottom: 30px;
+    font-size: 18px;
 }
 
 p.indice {
@@ -237,6 +238,22 @@ p.tituloLista {
 .card-title {
     margin-top: 0px !important;
     font-size: max(15px, 1.3vw);
+}
+
+.legenda-imagem {
+    font-size: 12px;
+    white-space: nowrap;
+    margin-left: 0 !important;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Três colunas lado a lado: texto longo precisa caber sem quebrar */
+@media (min-width: 576px) and (max-width: 767px) {
+    .legenda-imagem {
+        font-size: 10px;
+    }
 }
 
 .video,
@@ -459,10 +476,16 @@ footer img {
     align-items: center;
     justify-content: center;
     position: relative;
+    height: 360px;
+    overflow: hidden;
 }
 
 .capa img {
     max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
 
 .fundoCapa {
